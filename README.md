@@ -1,13 +1,23 @@
-# 💫 About Me:
- I'm a Web Developer passionate about crafting clean, efficient solutions. Currently working with ReactJS, NodeJS, and exploring cloud architecture like AWS. Committed to writing maintainable code and building accessible user experiences.<br><br>💻 Tech stack: Python, C++, JavaScript React.js, Tailwind CSS, Node.js, Express.js, MongoDB, MySQL, PostgreSQL<br><br>🌱 Learning: Next.js<br><br>💬 Ask me about: Frontend Architecture, State Management Patterns<br><br>🔭 Current projects:<br> - Building a blogging web app that helps people organize their thoughts and explore trending topics in real time<br> - Developing an AI-powered image discovery and sharing platform where users can explore, upload, and save high-quality images with verified publishing and smart watermarking.
+# Built by Darsh
 
+I like following the data behind what people see on screen. In ZappChat, that’s a message reaching the other person. In Parcel Pantry, it’s an order from a raw file becoming part of the daily sales total.
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/darsh-parikh-66538a251) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/DarshParikh25) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:parikhdarsh121@gmail.com) 
+## On my workbench
 
-# 💻 Tech Stack:
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=flat&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=flat&logo=javascript&logoColor=%23F7DF1E) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=flat&logo=css3&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=flat&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=flat&logo=c%2B%2B&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat&logo=openjdk&logoColor=white) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=flat&logo=markdown&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=flat&logo=python&logoColor=ffdd54) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=flat&logo=npm&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=flat&logo=react&logoColor=%2361DAFB) ![SASS](https://img.shields.io/badge/SASS-hotpink.svg?style=flat&logo=SASS&logoColor=white) ![React Hook Form](https://img.shields.io/badge/React%20Hook%20Form-%23EC5990.svg?style=flat&logo=reacthookform&logoColor=white) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=flat&logo=react-router&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=flat&logo=vite&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=flat&logo=mysql&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=flat&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=flat&logo=github&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=darsh-builds&theme=dark&hide_border=true&include_all_commits=false&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=darsh-builds&theme=dark&hide_border=true)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=darsh-builds&theme=dark&hide_border=true&include_all_commits=false&count_private=true&layout=compact)
+### Parcel Pantry
+
+Order files tell you what people bought. Menu files add details about each item, and location files show where the orders went. I’m bringing those files together in Databricks so a restaurant can track daily sales, see which dishes sell most, and compare cancellation rates across delivery areas.
+
+I use Spark SQL and Delta Lake to clean the records and prepare them for reporting. An order with three dishes still counts as one order. I use the individual items to see what sells, but count the order total only once when calculating revenue.
+
+## Other things I’ve built
+
+### [imaginAI](https://github.com/darsh-builds/imaginAI)
+
+A text-to-image app where users can write a prompt, generate an image, and download it. I built a credit system for image generation and integrated Razorpay so users can top up their balance.
+
+### [ZappChat](https://github.com/darsh-builds/ZappChat)
+
+A one-to-one chat app that supports text and images. I used Socket.IO so new messages and changes in online status show up without refreshing the page.
+
+[Find me on LinkedIn](https://www.linkedin.com/in/darshparikh00/)
